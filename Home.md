@@ -32,37 +32,33 @@ Welcome to the programming_practice wiki!
 |[Tree: Level Order Traversal](https://www.hackerrank.com/challenges/tree-level-order-traversal)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/TreeLevelOrderTraversal.cpp)|
 |[Tree: Inorder Traversal](https://www.hackerrank.com/challenges/tree-inorder-traversal)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/TreeInorderTraversal.cpp)|
 |[Tree: Postorder Traversal](https://www.hackerrank.com/challenges/tree-postorder-traversal)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/TreePostorderTraversal.cpp)|
-|[Tree: Height](https://www.hackerrank.com/challenges/tree-height-of-a-binary-tree)||
 |[Cycle Detection](https://www.hackerrank.com/challenges/detect-whether-a-linked-list-contains-a-cycle)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/LinkedListCycleDetection.cpp)|
 |[Contacts](https://www.hackerrank.com/challenges/contacts)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Contacts.cpp)|
 |[Dynamic Array](https://www.hackerrank.com/challenges/dynamic-array)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/DynamicArray.cpp)|
 |[Arrays - DS](https://www.hackerrank.com/challenges/arrays-ds)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/2DArrayDS.cpp)|
-|[Migratory Birds](https://www.hackerrank.com/challenges/migratory-birds)|[C++][(https://github.com/jmmal/programming_practice/blob/master/HackerRank/MigratoryBirds.cpp)|
-|[Birthday Chocolate](https://www.hackerrank.com/challenges/delete-a-node-from-a-linked-list)||
-|[Breaking the Records](https://www.hackerrank.com/challenges/breaking-best-and-worst-records)||
-|[Funny String](https://www.hackerrank.com/challenges/funny-string)||
-|[Sparse Arrays](https://www.hackerrank.com/challenges/sparse-arrays)||
-|[Linked List: Cycle Detection](https://www.hackerrank.com/challenges/ctci-linked-list-cycle)||
-|[Hash Tables: Ransom Note](https://www.hackerrank.com/challenges/ctci-ransom-note)||
-|[Kangaroo](https://www.hackerrank.com/challenges/kangaroo)||
-|[Pangrams](https://www.hackerrank.com/challenges/pangrams)||
-|[Apple and Orange](https://www.hackerrank.com/challenges/apple-and-orange)||
-|[CamelCase](https://www.hackerrank.com/challenges/camelcase)||
-|[Super Reduced String](https://www.hackerrank.com/challenges/reduced-string)||
-|[Grading Students](https://www.hackerrank.com/challenges/grading)||
-|[Big Sorting](https://www.hackerrank.com/challenges/big-sorting)||
-|[Quicksort In-Place](https://www.hackerrank.com/challenges/quicksort3)||
-|[Quicksort 2 - Sorting](https://www.hackerrank.com/challenges/quicksort2)||
-|[Quicksort 1 - Partition](https://www.hackerrank.com/challenges/quicksort1)||
-|[Mini-Max Sum](https://www.hackerrank.com/challenges/mini-max-sum)||
-|[A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum)||
-|[Time Conversion](https://www.hackerrank.com/challenges/time-conversion)||
-|[Staircase](https://www.hackerrank.com/challenges/staircase)||
-|[Plus Minus](https://www.hackerrank.com/challenges/plus-minus)||
-|[Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference)||
-|[Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets)||
-|[Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum)||
-|[Solve Me First](https://www.hackerrank.com/challenges/solve-me-first)||
-|[Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles)||
-|[Strings: Making Anagrams](https://www.hackerrank.com/challenges/ctci-making-anagrams)||
-|[Arrays: Left Rotation](https://www.hackerrank.com/challenges/ctci-array-left-rotation)||
+|[Migratory Birds](https://www.hackerrank.com/challenges/migratory-birds)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/MigratoryBirds.cpp)|
+|[Birthday Chocolate](https://www.hackerrank.com/challenges/delete-a-node-from-a-linked-list)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/BirthdayChocolate.cpp)|
+|[Breaking the Records](https://www.hackerrank.com/challenges/breaking-best-and-worst-records)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/BreakingTheRecords.cpp)|
+|[Funny String](https://www.hackerrank.com/challenges/funny-string)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/FunnyString.cpp)|
+|[Sparse Arrays](https://www.hackerrank.com/challenges/sparse-arrays)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/SparseArrays.cpp)|
+|[Linked List: Cycle Detection](https://www.hackerrank.com/challenges/ctci-linked-list-cycle)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/LinkedListCycleDetection.cpp)|
+|[Hash Tables: Ransom Note](https://www.hackerrank.com/challenges/ctci-ransom-note)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/HashTableRansomNote.cpp)|
+|[Kangaroo](https://www.hackerrank.com/challenges/kangaroo)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Kangaroo.cpp)|
+|[Pangrams](https://www.hackerrank.com/challenges/pangrams)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Pangrams.cpp)|
+|[Apple and Orange](https://www.hackerrank.com/challenges/apple-and-orange)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/AppleAndOrange.cpp)|
+|[CamelCase](https://www.hackerrank.com/challenges/camelcase)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/CamelCase.cpp)|
+|[Super Reduced String](https://www.hackerrank.com/challenges/reduced-string)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/SuperReducedString.cpp)|
+|[Grading Students](https://www.hackerrank.com/challenges/grading)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/GradingStudents.cpp)|
+|[Big Sorting](https://www.hackerrank.com/challenges/big-sorting)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/BigSorting.cpp)|
+|[Quicksort In-Place](https://www.hackerrank.com/challenges/quicksort3)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/QuicksortInPlace.cpp)|
+|[Quicksort 2 - Sorting](https://www.hackerrank.com/challenges/quicksort2)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Quicksort2.cpp)|
+|[Quicksort 1 - Partition](https://www.hackerrank.com/challenges/quicksort1)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Quicksort1.cpp)|
+|[Mini-Max Sum](https://www.hackerrank.com/challenges/mini-max-sum)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/MiniMaxSum.cpp)|
+|[A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/AVeryBigSum.cpp)|
+|[Time Conversion](https://www.hackerrank.com/challenges/time-conversion)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/TimeConversion.cpp)|
+|[Staircase](https://www.hackerrank.com/challenges/staircase)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/Staircase.cpp)|
+|[Plus Minus](https://www.hackerrank.com/challenges/plus-minus)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/PlusMinus.cpp)|
+|[Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/DiagonalDifference.rb)|
+|[Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/CompareTheTriplets.rb)|
+|[Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/SimpleArraySum.cpp)|
+|[Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/BirthdayCakeCandles.cpp)|
