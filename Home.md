@@ -62,3 +62,4 @@ Welcome to the programming_practice wiki!
 |[Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/CompareTheTriplets.rb)|
 |[Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/SimpleArraySum.cpp)|
 |[Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/BirthdayCakeCandles.cpp)|
+|[Viral Advertising](https://www.hackerrank.com/challenges/strange-advertising?utm_campaign=challenge-recommendation&utm_medium=email&utm_source=24-hour-campaign)|[C++](https://github.com/jmmal/programming_practice/blob/master/HackerRank/ViralAdvertising.cpp)|
